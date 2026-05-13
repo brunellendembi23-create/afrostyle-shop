@@ -1,0 +1,442 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#FEF3C7;
+    color:#111827;
+}
+
+header{
+    background:#111827;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo du site */
+.logo{
+    font-family:'Playfair Display', serif;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    background:url('../images/banner.jpeg');
+    background-size:cover;
+    background-position:center;
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Zone texte de la bannière */
+.overlay{
+    border-radius:20px;
+    background:rgba(0,0,0,0.5);
+    padding:40px;
+    color:white;
+    text-align:center;
+}
+
+.overlay h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#D97706;
+    color:white;
+    text-decoration:none;
+}
+
+/* Bouton des cartes */
+.btn-card{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#92400E;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover,
+.btn-card:hover{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:orange;
+    color:white;
+    text-decoration:none;
+}
+
+.presentation,
+.page-content{
+    padding:50px;
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+/* Cartes produits et collections */
+.card{
+    border:2px solid #D97706;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:18px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+form{
+    width:400px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+textarea{
+    padding:12px;
+}
+
+button{
+    border-radius:12px;
+    padding:12px;
+    background:black;
+    color:white;
+    border:none;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:15px;
+    }
+
+    .overlay h1{
+        font-size:30px;
+    }
+
+    form{
+        width:100%;
+    }
+}
+/* ================= SECTION PRESENTATION ================= */
+
+.presentation{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.presentation h2{
+    font-size:40px;
+    margin-bottom:20px;
+    color:#92400E;
+    font-family:'Playfair Display', serif;
+}
+
+.presentation p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* ================= HERO BUTTONS ================= */
+
+.hero-buttons{
+    margin-top:25px;
+}
+
+.btn-contact{
+    display:inline-block;
+    padding:12px 25px;
+    background:#065F46;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    margin-left:15px;
+}
+
+/* ================= PRODUITS POPULAIRES ================= */
+
+.popular-products{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.popular-products h2{
+    font-size:38px;
+    margin-bottom:30px;
+    color:#92400E;
+    font-family:'Playfair Display', serif;
+}
+
+/* ================= AVANTAGES ================= */
+
+.advantages{
+    padding:60px 40px;
+    text-align:center;
+    background:white;
+}
+
+.advantages h2{
+    font-size:38px;
+    margin-bottom:30px;
+    color:#92400E;
+    font-family:'Playfair Display', serif;
+}
+
+/* ================= CARDS ================= */
+
+.card h3{
+    margin-top:15px;
+    margin-bottom:10px;
+    color:#111827;
+}
+
+.card p{
+    line-height:1.6;
+}
+
+/* ================= IMAGES ================= */
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+/* ================= TITRE HERO ================= */
+
+.overlay h1{
+    font-size:55px;
+    margin-bottom:20px;
+    font-family:'Playfair Display', serif;
+}
+
+.overlay p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* ABOUT PAGE STYLES    */
+
+/* Hero Section */
+.about-hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), #8B4513;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    margin: 0 0 15px 0;
+    letter-spacing: 2px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Intro Section */
+.about-intro {
+    background: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about-intro-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-intro h2 {
+    color: #8B4513;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-intro p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Values Section */
+.about-values {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.about-values h2 {
+    color: #111;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.values-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.value-card {
+    background: white;
+    padding: 40px 30px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.value-icon {
+    font-size: 36px;
+    color: #D4A853;
+    margin-bottom: 20px;
+}
+
+.value-card h3 {
+    color: #111;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.value-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Mission Section */
+.about-mission {
+    background: #111;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.mission-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-mission h2 {
+    color: #D4A853;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about-mission p {
+    font-size: 16px;
+    line-height: 1.9;
+    opacity: 0.9;
+}
+
+/* Stats Section */
+.about-stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    background: white;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.stat-number {
+    display: block;
+    font-size: 48px;
+    font-weight: bold;
+    color: #8B4513;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    display: block;
+    font-size: 14px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-hero h1 {
+        font-size: 32px;
+    }
+    
+    .values-grid {
+        gap: 20px;
+    }
+    
+    .value-card {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .stat-number {
+        font-size: 36px;
+    }
+    
+    .about-stats {
+        gap: 20px;
+    }
+}
+
